@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "moreshadows",
+  "version": "1.0.0",
+  "name": "More Shadows",
+  "description": "Darker block sides and corners.",
+  "environment": "client",
+  "mixins": ["moreshadows.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25" }
+}
